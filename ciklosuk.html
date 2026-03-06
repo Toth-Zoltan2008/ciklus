@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ciklusok</title>
+    <script type="text/javascript" src="script_ciklusok.js"></script>
+</head>
+<body>
+    <h1>Ciklusfajták</h1>
+    <h2>pitiáner számlálós ciklus</h2>
+
+    <form name="számlalos">
+        adjon meg egy számot:<br>
+        <input type="text" name="hanyszor"/><br>
+        <input type="button" name="kiir" onclick="csillag()"><br>
+        <input type="text" name="eredm">
+    </form>
+    <h2>előtesztelős ciklus</h2>
+
+    <form name="elolteszt">
+        mennyi pénzed van?<br>
+        <input type="text" name="osszeg"><br>
+        mennyi lenne az elért célösszeg?<br>
+        <input type="text" name="cel"><br>
+        mennyi a havi kamat:<br>
+        <input type="text" name="kamat"/><br>
+        <input type="button" value="szamolj!" onclick="kamatszam_e()"><br>
+        <input type="button" value="ujra" onclick="ujra()"><br>
+        ennyi hónap kell, hogy elérd a kívánt összeget:<br>
+        <input type="text" name="eredmeny">
+    </form>
+    <h2>hátultesztelős ciklus</h2>
+    <form name="hatulteszt">
+        mennyi pénzed van?
+        <input type="text" name="osszeg"><br>
+        mennyi lenne az elért célöszeg?<br>
+        <input type="text" name="cel" ><br>
+        mennyi a havi kamat: <br>
+        <input type="text" name="kamat" ><br>
+        <input type="button" name="szamolj" onclick="kamatszam_e()"><br>
+        <input type="button" name="ujra" onclick="ujra()"><br>
+        ennyi honap kell, hogy elérd a kivánt összeget: <br>
+        <input type="text" name="eredmeny">
+    </form>
+    <h2>számlálos ciklus pénzgyüjtéshez</h2>
+    <form name="penzszamlal">
+        mennyi pénzed van?<br>
+        <input type="text" name="osszegp"><br>
+        hány hónapra fektetnéd be: <br>
+        <input type="text" name="hop"><br>
+        mennyi a havi kamat: <br>
+        <input type="text" name="kamatp"><br>
+        <input type="button" name="szamolj" onclick="hoszam()">
+        <input type="button" name="ujra" onclick="ujra()">
+    </form>
+</body>
+</html>
